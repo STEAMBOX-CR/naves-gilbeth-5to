@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAiAAiAIgAAACISFWEiAAAAICIiIgIAAAAALiIiwAAAAAAuIiLAAAAAAC4iIsAAAAAALiIiwAAAAAAuIiLAAAAAAC4iIsAAAAAALiIiwAAAAAAuIiLAAAAAACIiIgAAAAAAIi7iAAAAAAAgIgIAAAAAAAAiAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Nave"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAzAwAAAAAAMDMzAAAAMDMzPzMzAwAzMzMzMzPzADMz8zMzMzMAMzMz8zMzMwAzMzMzMzMzMDMz8zMz8zMwMzMzMzMzM/AzM/MzMzMzMDMzMzPzMzMwMzMzMzM/AzAAMDMzMzMAAAAAMzMzAwAAAAAwPzMDAAAAAAAwMwMAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Meteorito"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
